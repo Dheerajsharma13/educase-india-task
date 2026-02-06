@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6C25FF;
+  --color-primary-hover: #5818e6;
+  --color-secondary: #CEBAFF;
+  --color-dark: #1D2226;
+  --color-light: #919191;
+  --color-background: #F7F8F9;
+  --color-card: #FFFFFF;
+  --color-input-border: #F3F3F3;
+  --color-agency-selector: #F7F8F9;
+
+  --font-rubik: 'Rubik', sans-serif;
+
+  --shadow-card: 0px 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-rubik);
+    @apply antialiased bg-gray-200;
+  }
+}
